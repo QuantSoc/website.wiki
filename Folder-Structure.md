@@ -1,6 +1,6 @@
 # Folder Structure
 
-If you are unfamiliar with React, it needs to be compiled into vanilla javascript for it to be runnable statically. 
+If you are unfamiliar with React, it needs to be compiled into vanilla JavaScript for it to be runnable statically. 
 This is all done behind the scenes so no need to worry, but it does give us much more freedom to our folder structure. 
 
 Generally, there are two main folders, `public` and `src`.
