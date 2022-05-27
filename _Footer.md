@@ -4,7 +4,6 @@
 
 <br>
 
-[Facebook](https://www.facebook.com/unswquantsoc) |
- [LinkedIn](https://www.linkedin.com/company/78403699/)
- | [Discord](https://discord.gg/KPUurH9T7r)
+<a href="https://www.facebook.com/unswquantsoc">Facebook</a> | <a href="https://www.linkedin.com/company/78403699/">LinkedIn</a> | <a href="https://discord.gg/KPUurH9T7r">Discord</a>
 
+<br>
