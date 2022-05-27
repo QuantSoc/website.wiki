@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+Welcome to the wiki for the main website of UNSW QuantSoc, here you can find FAQs, resources, conventions and structures of our website. If you have any questions or suggestions for us, you can contact us at [unsw.quantsoc@gmail.com](mailto:unsw.quantsoc@gmail.com). 
