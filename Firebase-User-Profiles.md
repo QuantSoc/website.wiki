@@ -2,12 +2,12 @@
 
 0: unverified
 
-1-9: verified
+1: verified
 
-10-19: subcom members
+2: subcom members
 
-20-29: subcom directors
+3: subcom directors
 
-30-39: executives
+4: executives
 
-40: superuser
+5: superuser
