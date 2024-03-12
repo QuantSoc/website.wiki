@@ -1,4 +1,4 @@
-## Classes
+## Ranks
 
 0: unverified
 
