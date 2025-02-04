@@ -2,7 +2,8 @@
 
 ## General Rules
 
-First off, code commits **cannot** and should not be directly pushed into `main`, as this is our passing production branch. Hence, all code is to be committed to a seperate branch relating to it's purpose. Once you are finished that ticket/task and the branch is ready to be merged, it'll be merged into and staged on `dev`, from which it'll be merged into `main` once we are ready to move it to production. 
+Code commits **cannot** and should not be directly pushed into `main`, `main` is our passing production branch. 
+ All code is to be committed to a seperate branch relating to it's purpose. Once you are finished with that ticket/task and the branch is ready to be merged, it'll be merged into and staged on `dev`, from which it'll be merged into `main` once we are ready to move it to production. 
 
 These development branches should try to have as minimal scope as possible. For example, each feature/fix should get it's own branch and be kept within that branch until finished and merged into `dev`. 
 
@@ -10,7 +11,7 @@ The purpose of this workflow is to not only protect the production environment f
 
 ## Branch Naming
 
-When naming your development branches, they should be prefixed with one of the following prefixes, followed by **at most three** words seperated by hyphens, describing the branches purpose. This isn't super strict, if you are unsure about which grouping to go with, as long as you pick one, it doesn't matter too much. 
+When naming your development branches, they should be prefixed with one of the following prefixes, followed by **at most three** words separated by hyphens, describing the branches purpose. This isn't super strict, if you are unsure about which grouping to go with, as long as you pick one, it doesn't matter too much. 
 
 ### Prefixes
 
